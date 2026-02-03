@@ -24,7 +24,7 @@ const course_config = {
   trust_text: "Built by Success and Brawn. No hype. Just results and standards.",
 
   details: [
-    "Instant access after purchase",
+    "“Includes a downloadable product research accelerator so you’re not starting from zero.”",
     "Watch on phone, tablet, or desktop",
     "High Quality HD Video"
   ],
